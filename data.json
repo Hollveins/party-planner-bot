@@ -1,0 +1,41 @@
+{
+  "6351048295": {
+    "event": {
+      "name": "Моя Вечеринка",
+      "budgetLimit": 100000
+    },
+    "guests": [
+      {
+        "id": 1781605427812,
+        "name": "Антон",
+        "email": "anton200109706@gmail.com",
+        "invitationStatus": "подтверждено",
+        "prefMusic": "Рок",
+        "prefFood": "Суши"
+      }
+    ],
+    "preferences": [],
+    "expenses": [
+      {
+        "name": "Еда",
+        "amount": 6000
+      },
+      {
+        "name": "Аренда",
+        "amount": 15000
+      }
+    ],
+    "tasks": [
+      {
+        "id": 1781639746064,
+        "text": "Заказать шампунь",
+        "done": true
+      },
+      {
+        "id": 1781640293476,
+        "text": "Купить продукты",
+        "done": true
+      }
+    ]
+  }
+}
